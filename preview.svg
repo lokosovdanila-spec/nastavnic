@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="70" x2="1150" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1726"/><stop offset=".52" stop-color="#070B12"/><stop offset="1" stop-color="#05070B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(220 320 -420 290 1000 155)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#287DF0" stop-opacity=".48"/><stop offset="1" stop-color="#287DF0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blue" x1="290" y1="280" x2="770" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7EAFF"/><stop offset=".5" stop-color="#86BBFF"/><stop offset="1" stop-color="#3988FF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="920" y1="165" x2="1140" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13243B"/><stop offset="1" stop-color="#0A101A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="640" rx="28" fill="url(#glow)"/>
+  <circle cx="1062" cy="318" r="207" stroke="#7DB6FF" stroke-opacity=".13"/>
+  <circle cx="1062" cy="318" r="248" stroke="#7DB6FF" stroke-opacity=".07"/>
+  <rect x="70" y="56" width="1140" height="1" fill="#A9CFFF" fill-opacity=".17"/>
+  <text x="80" y="98" fill="#F4F7FB" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1">ДАНИЛ <tspan fill="#78B2FF">ЛКСВ</tspan></text>
+  <text x="1202" y="98" text-anchor="end" fill="#AFC7E4" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">НАСТАВНИЧЕСТВО · 1 МЕСЯЦ</text>
+  <rect x="82" y="168" width="9" height="9" rx="4.5" fill="#72AEFF"/>
+  <text x="107" y="178" fill="#B9D8FF" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">ПРОДАЖИ И УПАКОВКА ПРЕДЛОЖЕНИЯ</text>
+  <text x="78" y="280" fill="#F4F7FB" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-4">Упакуй опыт.</text>
+  <text x="78" y="362" fill="url(#blue)" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-4">Продавай ценность.</text>
+  <text x="83" y="414" fill="#B6C1CF" font-family="Arial, sans-serif" font-size="18">Практика для менеджеров, продюсеров, монтажёров</text>
+  <text x="83" y="443" fill="#B6C1CF" font-family="Arial, sans-serif" font-size="18">и специалистов, которые продают свои навыки.</text>
+  <rect x="83" y="493" width="168" height="42" rx="21" fill="#F4F8FF"/>
+  <text x="167" y="519" text-anchor="middle" fill="#09111D" font-family="Arial, sans-serif" font-size="13" font-weight="700">4 НЕДЕЛИ · 4 ШАГА</text>
+  <rect x="918" y="165" width="244" height="330" rx="24" fill="url(#card)" stroke="#83B9FF" stroke-opacity=".3"/>
+  <rect x="940" y="188" width="200" height="1" fill="#A9CFFF" fill-opacity=".18"/>
+  <text x="942" y="220" fill="#81B8FF" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">СИСТЕМА ПРОДАЖ</text>
+  <circle cx="1039" cy="329" r="77" stroke="#78B2FF" stroke-opacity=".19"/>
+  <circle cx="1039" cy="329" r="58" stroke="#78B2FF" stroke-opacity=".38"/>
+  <circle cx="1039" cy="329" r="37" fill="#10233B" stroke="#8FC0FF" stroke-opacity=".7"/>
+  <text x="1039" y="336" text-anchor="middle" fill="#E6F2FF" font-family="Arial, sans-serif" font-size="22" font-weight="700">↗</text>
+  <rect x="951" y="437" width="176" height="33" rx="16.5" fill="#11243B" stroke="#6CA7F4" stroke-opacity=".4"/>
+  <text x="1039" y="458" text-anchor="middle" fill="#C5DEFF" font-family="Arial, sans-serif" font-size="11">ОТ ОПЫТА К СДЕЛКЕ</text>
+  <rect x="70" y="578" width="1140" height="1" fill="#A9CFFF" fill-opacity=".17"/>
+  <text x="80" y="610" fill="#7F90A5" font-family="Arial, sans-serif" font-size="11" letter-spacing="1">ПОЗИЦИОНИРОВАНИЕ · ОФФЕР · ДИАЛОГ · РОСТ</text>
+  <text x="1200" y="610" text-anchor="end" fill="#7F90A5" font-family="Arial, sans-serif" font-size="11">DANIL LKSV</text>
+</svg>
